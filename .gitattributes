@@ -1,0 +1,24 @@
+# Default: do not perform line-ending conversion
+* -text
+
+# Explicitly identify text files
+*.txt text
+*.md text
+*.c text
+*.h text
+*.asm text
+*.bat text
+*.mak text
+*.w text
+*.tex text
+
+# Binary files
+*.bin binary
+*.exe binary
+*.o binary
+*.dmp binary
+*.cel binary
+*.map binary
+*.zip binary
+*.wri binary
+*.doc binary
